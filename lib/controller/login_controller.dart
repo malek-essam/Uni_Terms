@@ -1,5 +1,6 @@
 import 'package:get/get.dart';
-import 'package:uni_terms/core/constants/My_routes.dart';
+
+import '../view/screens/auth/login_page.dart';
 
 abstract class LoginController extends GetxController {
   login();
@@ -12,6 +13,8 @@ class LoginControllerImp extends LoginController {
 
   @override
   ToSignUp() {
-    Get.toNamed(AppRoutes.LoginPage);
+    Get.to(() => LoginPage());
+
+    //Get.toNamed(AppRoutes.LoginPage);
   }
 }

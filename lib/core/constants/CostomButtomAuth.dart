@@ -69,3 +69,48 @@ class CostomButtomAuth extends StatelessWidget {
     );
   }
 }
+
+class CostomButtomAuthGoogle extends StatelessWidget {
+  final String text2;
+  final VoidCallback onPressed2;
+
+  const CostomButtomAuthGoogle({
+    super.key,
+    required this.text2,
+    required this.onPressed2,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 56,
+
+      //width: double.infinity,
+      child: ElevatedButton(
+        onPressed: onPressed2,
+        style: ElevatedButton.styleFrom(
+          backgroundColor: Colors.transparent, // لون الزر
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20), // pill shape
+          ),
+          elevation: 0,
+        ),
+        child: Row(
+          children: [
+            Text(
+              text2,
+              style: const TextStyle(
+                fontFamily: MyFonts.primary, // الخط
+                fontSize: MyFontSizes.size14,
+                fontWeight: FontWeight.w500,
+                color: MyColors.secondaryColor,
+              ),
+            ),
+            const Spacer(),
+            const Icon(Icons.wallet, color: Colors.red),
+          ],
+        ),
+      ),
+    );
+  }
+}

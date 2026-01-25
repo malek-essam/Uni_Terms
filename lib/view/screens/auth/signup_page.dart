@@ -66,19 +66,22 @@ class SignupPage extends StatelessWidget {
           const SizedBox(height: MySpacing.gap24),
           CostomButtomAuth(text: "Log In", onPressed: () {}),
 
-          const SizedBox(height: MySpacing.gap50),
+          const SizedBox(height: MySpacing.gap40),
           Text(
             "OR",
             textAlign: TextAlign.center,
             style: TextStyle(color: MyColors.secondaryColor),
           ),
 
-          const SizedBox(height: MySpacing.gap24),
-          CostomButtomAuth(text: "Log In", onPressed: () {}),
+          const SizedBox(height: MySpacing.gap18),
+          CostomButtomAuthGoogle(
+            text2: "Continue With Google",
+            onPressed2: () {},
+          ),
 
-          const SizedBox(height: MySpacing.gap80),
+          const SizedBox(height: MySpacing.gap26),
           CostomText_S_L_in(
-            SingUpText: 'Sing Up',
+            SingUpText: 'Join Us',
             ontap: () {
               controller.ToSignUp();
             },
